@@ -1,0 +1,22 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datasets (download separately) and local results
+data/
+outputs/
+*.mat
+*.npy
+*.npz
+*.pth
+*.eeg
+*.vhdr
+*.vmrk
+*.fif
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
